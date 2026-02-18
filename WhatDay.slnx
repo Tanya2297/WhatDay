@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="WhatDay/WhatDay1.csproj" />
+  <Project Path="WhatDay2/WhatDay2.csproj" />
+  <Project Path="WhatDay3/WhatDay3.csproj" />
+  <Project Path="WhatDay4/WhatDay4.csproj" />
+  <Project Path="WhatDayDateTimeFormatting/WhatDayDateTimeFormatting.csproj" />
+</Solution>
